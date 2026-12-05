@@ -6,7 +6,7 @@
 # -- Project information -----------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
 
-project = 'TaskFlow Notes'
+project = 'My Documents'
 copyright = '2026, Syeda Mahrukh'
 author = 'Syeda Mahrukh'
 release = '0.1'

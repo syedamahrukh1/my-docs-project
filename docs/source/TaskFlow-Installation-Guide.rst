@@ -1,5 +1,5 @@
-Getting Started
-===============
+Task Flow Installation Guide
+============================
 
 Welcome to **TaskFlow Notes**. This guide covers installation and your first note.
 

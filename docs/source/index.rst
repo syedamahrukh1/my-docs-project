@@ -1,24 +1,14 @@
-.. TaskFlow Notes documentation master file, created by
-   sphinx-quickstart on Fri Nov 27 11:05:50 2026.
-   You can adapt this file completely to your liking, but it should at least
-   contain the root `toctree` directive.
+Syeda Mahrukh — Docs & Tutorials
+================================
 
-TaskFlow Notes documentation
-============================
+I am a Cloud Engineer and love to document. I document everything that I learn about and mostly able to share it as well publicly. I have just started learning reStructuredText and these are the documents that I have made with this tool.
 
-Add your content using ``reStructuredText`` syntax. See the
-`reStructuredText <https://www.sphinx-doc.org/en/master/usage/restructuredtext/index.html>`_
-documentation for details.
-
+Projects & Guides
+-----------------
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Contents:
+   :maxdepth: 1
+   :caption: Guides:
 
-	getting started
-
-Indices and Tables
-==================
-
-* :ref:`genindex`
-* :ref:`search`
+   Create-A-LAMP-Server-on-Ubuntu
+   TaskFlow-Installation-Guide
