@@ -8,7 +8,7 @@ Projects & Guides
 
 .. toctree::
    :maxdepth: 1
-   :caption: Guides:
+   :caption: Content:
 
    Create-A-LAMP-Server-on-Ubuntu
    TaskFlow-Installation-Guide
